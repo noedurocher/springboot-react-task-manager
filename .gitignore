@@ -1,0 +1,25 @@
+# React
+node_modules/
+dist/
+
+# Spring Boot
+target/
+*.class
+
+# H2 Database
+data/
+*.mv.db
+*.trace.db
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
